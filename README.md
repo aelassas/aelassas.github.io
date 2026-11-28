@@ -41,6 +41,8 @@ In the project directory, you can run:
 aelassas.github.io/
 ├── contact/
 │   └── index.html        # Contact page HTML markup, SEO tags, and JSON-LD schema
+├── privacy/
+│   └── index.html        # Privacy policy page HTML markup, SEO tags, and JSON-LD schema
 ├── public/
 │   ├── assets/           # Static assets (images, self-hosted fonts)
 │   ├── locales/          # i18n translation JSON files (en, fr, de, es, pt-br, pt-pt, it, zh, ja, ko)

@@ -1,6 +1,7 @@
 import { initGA } from './ga.js'
 import { loadInitialLanguage, switchLang } from './i18n.js'
 import {
+  initCookieNotice,
   initHamburgerMenu,
   initLanguageMenu,
   initThemeToggle,
@@ -21,6 +22,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     initLanguageMenu(switchLang)  // Language dropdown logic
     // initLanguageMenu(setLang)  // Language dropdown logic, no reload
     initThemeToggle()          // Light/dark mode toggle
+    initCookieNotice()         // Dismissible cookie notice banner
     updateFooterYear()         // Set current year in footer
   } catch (err) {
     console.error('Error during app initialization:', err)

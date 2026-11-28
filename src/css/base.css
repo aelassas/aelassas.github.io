@@ -492,6 +492,62 @@ main p {
   gap: 0.25rem 1.25rem;
 }
 
+/* Cookie Notice */
+.cookie-notice {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: calc(100vw - 3rem);
+  padding: 0.65rem 0.9rem;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.cookie-notice.show {
+  display: flex;
+}
+
+.cookie-notice p {
+  margin: 0;
+}
+
+.cookie-notice a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cookie-notice button {
+  flex-shrink: 0;
+  padding: 0.4rem 0.85rem;
+  min-height: 34px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: inherit;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease);
+}
+
+.cookie-notice button:hover {
+  background: var(--btn-hover);
+}
+
 @keyframes nav-in {
   from {
     opacity: 0;
@@ -558,6 +614,14 @@ main p {
 
   main h2 {
     scroll-margin-top: 15rem;
+  }
+
+  .cookie-notice {
+    right: 1rem;
+    left: 1rem;
+    bottom: 1rem;
+    max-width: none;
+    justify-content: space-between;
   }
 }
 

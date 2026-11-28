@@ -76,6 +76,16 @@ export function applyTranslations(translations) {
       el.setAttribute('placeholder', translation)
     }
   })
+
+  // Apply translations for aria-label attributes
+  document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
+    const key = el.getAttribute('data-i18n-aria-label')
+    // eslint-disable-next-line security/detect-object-injection
+    const translation = translations[key]
+    if (translation) {
+      el.setAttribute('aria-label', translation)
+    }
+  })
 }
 
 /**

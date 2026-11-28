@@ -6,6 +6,7 @@
 
 - [Home](https://wexdev.com/): Overview, open-source projects, books, and acknowledgments.
 - [Contact](https://wexdev.com/contact/): Contact details and direct inquiries.
+- [Privacy Policy](https://wexdev.com/privacy/): Privacy policy detailing Google Analytics usage, browser storage, and contact form data handling.
 
 ## Open-Source Projects
 

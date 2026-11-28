@@ -161,3 +161,47 @@ export function updateFooterYear() {
     yearElem.textContent = new Date().getFullYear()
   }
 }
+
+/**
+ * Safely reads the stored cookie notice dismissal state from localStorage.
+ * @returns {string|null}
+ */
+export function getStoredCookieNotice() {
+  try {
+    return localStorage.getItem('cookie-notice-dismissed')
+  } catch {
+    return null
+  }
+}
+
+/**
+ * Safely persists the cookie notice dismissal state in localStorage.
+ */
+function storeCookieNotice() {
+  try {
+    localStorage.setItem('cookie-notice-dismissed', 'true')
+  } catch {
+    // Storage may be unavailable in privacy-restricted browsing contexts.
+  }
+}
+
+/**
+ * Initializes the dismissible cookie notice banner and remembers user dismissal.
+ */
+export function initCookieNotice() {
+  const notice = document.getElementById('cookie-notice')
+  const okBtn = document.getElementById('cookie-notice-ok')
+  if (!notice || !okBtn) return
+
+  if (getStoredCookieNotice() === 'true') {
+    notice.classList.remove('show')
+    return
+  }
+
+  notice.classList.add('show')
+
+  okBtn.addEventListener('click', () => {
+    storeCookieNotice()
+    notice.classList.remove('show')
+  })
+}

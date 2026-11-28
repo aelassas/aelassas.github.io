@@ -376,4 +376,192 @@
     <priority>0.7</priority>
   </url>
 
+
+  <url>
+    <loc>https://wexdev.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=fr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=pt-br</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=pt-pt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=it</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=ja</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://wexdev.com/privacy/?lang=ko</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wexdev.com/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://wexdev.com/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://wexdev.com/privacy/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://wexdev.com/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://wexdev.com/privacy/?lang=pt-br"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://wexdev.com/privacy/?lang=pt-pt"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://wexdev.com/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://wexdev.com/privacy/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://wexdev.com/privacy/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wexdev.com/privacy/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wexdev.com/privacy/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
 </urlset>
