@@ -53,7 +53,7 @@
   "privacy.heading": "隐私政策",
   "privacy.intro": "本网站（wexdev.com）是 Akram El Assas 的个人作品集网站。本网站不需要用户账户，不展示任何广告，也不会向第三方广告商出售或共享个人信息。",
   "privacy.analytics.heading": "流量统计",
-  "privacy.analytics.desc": "本网站使用 Google Analytics 4 来了解汇总流量、页面浏览量、语言选择和引荐来源。Google Analytics 使用第一方 Cookie（<code>_ga</code>）来区分访问。广告功能和广告个性化均已禁用，且不会设置任何第三方广告 Cookie。",
+  "privacy.analytics.desc": "本网站使用 Google Analytics 4 来了解汇总流量、页面浏览量、语言选择和引荐来源。Google Analytics 使用第一方 Cookie（<code>_ga</code> 和 <code>_ga_*</code>）来区分访问。广告功能和广告个性化均已禁用，且不会设置任何第三方广告 Cookie。",
   "privacy.analytics.optOut": "请访问 <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google 隐私权政策</a>了解 Google 如何处理数据，或使用 <a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener noreferrer\">Google Analytics 停用浏览器插件</a>选择退出。",
   "privacy.storage.heading": "浏览器存储",
   "privacy.storage.intro": "本网站仅出于基本功能目的使用浏览器 <code>localStorage</code>：",

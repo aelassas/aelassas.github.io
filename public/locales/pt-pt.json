@@ -53,7 +53,7 @@
   "privacy.heading": "Política de Privacidade",
   "privacy.intro": "Este site (wexdev.com) é o portfólio pessoal de Akram El Assas. Não requer contas de utilizador, não apresenta publicidade e não vende nem partilha informações pessoais com anunciantes terceiros.",
   "privacy.analytics.heading": "Analítica",
-  "privacy.analytics.desc": "Este site utiliza o Google Analytics 4 para compreender o tráfego agregado, visualizações de página, seleção de idioma e origens de referência. O Google Analytics utiliza cookies próprios (<code>_ga</code>) para distinguir visitas. As funcionalidades de publicidade e a personalização de anúncios estão desativadas e não são definidos cookies de publicidade de terceiros.",
+  "privacy.analytics.desc": "Este site utiliza o Google Analytics 4 para compreender o tráfego agregado, visualizações de página, seleção de idioma e origens de referência. O Google Analytics utiliza cookies próprios (<code>_ga</code> e <code>_ga_*</code>) para distinguir visitas. As funcionalidades de publicidade e a personalização de anúncios estão desativadas e não são definidos cookies de publicidade de terceiros.",
   "privacy.analytics.optOut": "Saiba mais sobre como a Google processa dados na <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Política de Privacidade da Google</a> ou desative a recolha através do <a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener noreferrer\">Suplemento do navegador para desativação do Google Analytics</a>.",
   "privacy.storage.heading": "Armazenamento do navegador",
   "privacy.storage.intro": "Este site utiliza o <code>localStorage</code> do navegador estritamente para funcionalidades essenciais:",

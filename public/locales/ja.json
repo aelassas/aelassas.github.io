@@ -53,7 +53,7 @@
   "privacy.heading": "プライバシーポリシー",
   "privacy.intro": "当ウェブサイト（wexdev.com）は Akram El Assas の個人ポートフォリオサイトです。ユーザーアカウントの作成は不要であり、広告の表示や第三者広告主への個人情報の販売・共有は一切行いません。",
   "privacy.analytics.heading": "アクセス解析",
-  "privacy.analytics.desc": "当ウェブサイトでは、全体のトラフィック、ページビュー、言語選択、参照元を把握するために Google Analytics 4 を使用しています。Google Analytics は訪問を識別するためにファーストパーティ Cookie（<code>_ga</code>）を使用します。広告機能および広告のパーソナライズは無効化されており、サードパーティの広告用 Cookie は設定されません。",
+  "privacy.analytics.desc": "当ウェブサイトでは、全体のトラフィック、ページビュー、言語選択、参照元を把握するために Google Analytics 4 を使用しています。Google Analytics は訪問を識別するためにファーストパーティ Cookie（<code>_ga</code> と <code>_ga_*</code>）を使用します。広告機能および広告のパーソナライズは無効化されており、サードパーティの広告用 Cookie は設定されません。",
   "privacy.analytics.optOut": "Google によるデータ処理の詳細については <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google プライバシーポリシー</a>をご確認いただくか、<a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener noreferrer\">Google アナリティクス オプトアウト アドオン</a>を使用して無効化できます。",
   "privacy.storage.heading": "ブラウザストレージ",
   "privacy.storage.intro": "当ウェブサイトでは、基本機能のためにのみブラウザの <code>localStorage</code> を使用します：",
