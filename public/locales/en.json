@@ -60,6 +60,7 @@
   "privacy.storage.lang": "<strong>Language preference (<code>lang</code>):</strong> Remembers your selected interface language.",
   "privacy.storage.theme": "<strong>Theme preference (<code>theme</code>):</strong> Remembers your light or dark mode setting.",
   "privacy.storage.notice": "<strong>Cookie notice state (<code>cookie-notice-dismissed</code>):</strong> Remembers that you dismissed the cookie notice banner.",
+  "privacy.storage.gcl": "<strong>Google Tag metadata (<code>_gcl_ls</code>):</strong> Created automatically by Google's tag script (<code>gtag.js</code>) for internal tag state management.",
   "privacy.contactForm.heading": "Contact Form",
   "privacy.contactForm.desc": "When you submit a message through the <a href=\"/contact/\">Contact</a> page, your name, email address, and message are processed by <a href=\"https://formspree.io/legal/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Formspree</a> solely to deliver your inquiry and allow me to respond.",
   "privacy.hosting.heading": "Hosting and External Links",

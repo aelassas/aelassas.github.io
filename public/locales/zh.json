@@ -60,6 +60,7 @@
   "privacy.storage.lang": "<strong>语言偏好（<code>lang</code>）：</strong>记住您选择的界面语言。",
   "privacy.storage.theme": "<strong>主题偏好（<code>theme</code>）：</strong>记住您的浅色或深色模式设置。",
   "privacy.storage.notice": "<strong>Cookie 提示状态（<code>cookie-notice-dismissed</code>）：</strong>记住您已关闭 Cookie 提示横幅。",
+  "privacy.storage.gcl": "<strong>Google 代码元数据（<code>_gcl_ls</code>）：</strong>由 Google 代码脚本（<code>gtag.js</code>）自动创建，用于内部代码状态管理。",
   "privacy.contactForm.heading": "联系表单",
   "privacy.contactForm.desc": "当您通过<a href=\"/contact/\">联系方式</a>页面提交消息时，您的姓名、电子邮件地址和消息内容将由 <a href=\"https://formspree.io/legal/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Formspree</a> 处理，仅用于转交您的咨询并便于我回复。",
   "privacy.hosting.heading": "托管与外部链接",
