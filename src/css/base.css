@@ -4,7 +4,7 @@
  * Light theme by default; dark theme via [data-theme="dark"].
  */
 
-/* Self-hosted Outfit (OFL), latin subset */
+/* Self-hosted KumbhSans (OFL), latin subset */
 @font-face {
   font-family: "KumbhSans";
   font-style: normal;
@@ -13,7 +13,7 @@
   src: url("/assets/fonts/kumbh-sans-latin-full-normal.woff2") format("woff2");
 }
 
-/* Metric-adjusted fallback to limit layout shift while Outfit loads */
+/* Metric-adjusted fallback to limit layout shift while KumbhSans loads */
 @font-face {
   font-family: "KumbhSans Fallback";
   src: local("Arial");
