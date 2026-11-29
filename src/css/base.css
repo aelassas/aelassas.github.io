@@ -6,16 +6,16 @@
 
 /* Self-hosted Outfit (OFL), latin subset */
 @font-face {
-  font-family: "Outfit";
+  font-family: "KumbhSans";
   font-style: normal;
   font-weight: 300 700;
   font-display: swap;
-  src: url("/assets/fonts/outfit-latin.woff2") format("woff2");
+  src: url("/assets/fonts/kumbh-sans-latin-full-normal.woff2") format("woff2");
 }
 
 /* Metric-adjusted fallback to limit layout shift while Outfit loads */
 @font-face {
-  font-family: "Outfit Fallback";
+  font-family: "KumbhSans Fallback";
   src: local("Arial");
   size-adjust: 100%;
   ascent-override: 100%;
@@ -24,7 +24,7 @@
 }
 
 :root {
-  --font: "Outfit", "Outfit Fallback", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font: "KumbhSans", "KumbhSans Fallback", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --radius: 8px;
   --radius-sm: 4px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
