@@ -60,7 +60,6 @@
   "privacy.storage.lang": "<strong>言語設定（<code>lang</code>）：</strong>選択された表示言語を記憶します。",
   "privacy.storage.theme": "<strong>テーマ設定（<code>theme</code>）：</strong>ライトモードまたはダークモードの設定を記憶します。",
   "privacy.storage.notice": "<strong>Cookie 通知状態（<code>cookie-notice-dismissed</code>）：</strong>Cookie 通知バナーを閉じたことを記憶します。",
-  "privacy.storage.gcl": "<strong>Google タグのメタデータ（<code>_gcl_ls</code>）：</strong>タグの内部状態を管理するために Google のタグスクリプト（<code>gtag.js</code>）によって自動的に作成されます。",
   "privacy.contactForm.heading": "お問い合わせフォーム",
   "privacy.contactForm.desc": "<a href=\"/contact/\">お問い合わせ</a>ページからメッセージを送信すると、お名前、メールアドレス、メッセージ内容は、お問い合わせの送信および返信対応のみを目的として <a href=\"https://formspree.io/legal/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Formspree</a> により処理されます。",
   "privacy.hosting.heading": "ホスティングと外部リンク",
