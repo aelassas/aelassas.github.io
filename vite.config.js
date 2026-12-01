@@ -7,6 +7,25 @@ import { minify as minifyJs } from 'terser'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
+const themeHeadPlugin = () => ({
+  name: 'inject-theme-head',
+  transformIndexHtml() {
+    return [
+      {
+        tag: 'script',
+        children: `(function () {
+  var theme = 'light';
+  try { if (localStorage.getItem('theme') === 'dark') theme = 'dark'; } catch (e) { /* storage unavailable */ }
+  document.documentElement.setAttribute('data-theme', theme);
+  document.documentElement.classList.add('js');
+  if (theme === 'dark') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0b0b0e');
+})();`,
+        injectTo: 'head',
+      },
+    ]
+  },
+})
+
 const i18nHeadPlugin = () => ({
   name: 'inject-i18n-head',
   transformIndexHtml() {
@@ -148,12 +167,14 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
+        books: resolve(__dirname, 'books/index.html'),
         contact: resolve(__dirname, 'contact/index.html'),
         privacy: resolve(__dirname, 'privacy/index.html'),
       },
     },
   },
   plugins: [
+    themeHeadPlugin(),
     i18nHeadPlugin(),
     terserBundlePlugin(),
     htmlMinifyPlugin(),

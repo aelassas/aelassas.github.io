@@ -39,6 +39,8 @@ In the project directory, you can run:
 
 ```text
 aelassas.github.io/
+├── books/
+│   └── index.html        # Books and write-ups page HTML markup, SEO tags, and JSON-LD schema
 ├── contact/
 │   └── index.html        # Contact page HTML markup, SEO tags, and JSON-LD schema
 ├── privacy/

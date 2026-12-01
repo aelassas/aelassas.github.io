@@ -50,16 +50,6 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#f3f3f4">
 
-  <script>
-    (function () {
-      var theme = 'light';
-      try { if (localStorage.getItem('theme') === 'dark') theme = 'dark'; } catch (e) { /* storage unavailable */ }
-      document.documentElement.setAttribute('data-theme', theme);
-      document.documentElement.classList.add('js');
-      if (theme === 'dark') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0b0b0e');
-    })();
-  </script>
-
   <link rel="preload" href="/assets/fonts/kumbh-sans-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/src/css/base.css">
   <link rel="stylesheet" href="/src/css/home.css">
@@ -74,11 +64,7 @@
       <a class="brand" href="/">Akram El Assas</a>
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <a href="/" data-i18n="nav.home">Home</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#books" data-i18n="nav.books">Books</a>
-        <!-- <a href="#write-ups" data-i18n="nav.writeups">Write-ups</a> -->
-        <!-- <a href="#acknowledgments" data-i18n="nav.acknowledgments">Acknowledgments</a> -->
-        <!-- <a href="#connect" data-i18n="nav.connect">Connect</a> -->
+        <a href="/books/" data-i18n="nav.books">Books</a>
         <a href="/contact/" data-i18n="nav.contact">Contact</a>
       </nav>
 
@@ -163,37 +149,6 @@
         projects, reporting bugs, submitting pull requests, or simply saying thank you. Every bit is greatly
         appreciated.</p> -->
 
-      <h2 id="books" data-i18n="section.books">Books</h2>
-      <p data-i18n="books.intro">These books were previously available for purchase, but I now offer them for free so
-        everyone can benefit from their insights.</p>
-      <ul>
-        <li data-i18n="books.light_of_truth"><a href="https://2ly.link/27oLb" target="_blank"
-            rel="noopener noreferrer">Light of Truth (English - PDF)</a>: This book explores different worldviews and
-          theories about the universe and existence. Through logical reasoning, it examines creation and the purpose of
-          life, inviting readers to reflect and seek truth with an open mind.
-        </li>
-        <li data-i18n="books.lumieres_de_verites"><a href="https://2ly.link/27oLd" target="_blank"
-            rel="noopener noreferrer">Lumières de vérités (Français - PDF)</a>: Ce livre explore différentes conceptions
-          du
-          monde et théories sur l'origine de l'univers et la nature de l'existence. Par un raisonnement logique, il
-          invite les lecteurs à réfléchir à la création et au but de la vie, et à chercher la vérité avec un esprit
-          ouvert.</li>
-      </ul>
-
-      <!-- <h2 id="write-ups" data-i18n="section.writeups">Write-ups</h2>
-      <ul>
-        <li data-i18n="writeups.tdd"><a href="https://github.com/aelassas/tdd" target="_blank"
-            rel="noopener noreferrer">Test-Driven Development: A Comprehensive Guide</a></li>
-        <li data-i18n="writeups.functional_ts"><a href="https://github.com/aelassas/functional-ts" target="_blank"
-            rel="noopener noreferrer">Functional Programming in TypeScript</a></li>
-        <li data-i18n="writeups.functional_cs"><a href="https://github.com/aelassas/functional-cs" target="_blank"
-            rel="noopener noreferrer">Functional Programming in C#</a></li>
-        <li data-i18n="writeups.watcher"><a href="https://github.com/aelassas/watcher" target="_blank"
-            rel="noopener noreferrer">Build Your Own nodemon in a Few Lines of Code</a></li>
-        <li data-i18n="writeups.microservices"><a href="https://github.com/aelassas/microservices" target="_blank"
-            rel="noopener noreferrer">Microservices using ASP.NET Core, Ocelot, MongoDB and JWT</a></li>
-      </ul> -->
-
       <h2 id="acknowledgments" data-i18n="section.acknowledgments">Acknowledgments</h2>
       <p data-i18n="acknowledgments.intro">
         Thanks to <a href="https://signpath.io/?utm_source=foundation&utm_medium=github&utm_campaign=servy"
@@ -231,9 +186,10 @@
         <a href="https://github.com/aelassas" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/aelassas" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://keybase.io/aelassas" target="_blank" rel="noopener noreferrer">Keybase</a>
-        <a href="/contact/" data-i18n="nav.contact">Contact</a>
+        <!-- <a href="/books/" data-i18n="nav.books">Books</a>
+        <a href="/contact/" data-i18n="nav.contact">Contact</a> -->
         <a href="/privacy/" data-i18n="footer.privacy">Privacy</a>
-        <a href="#top" data-i18n="footer.back_to_top">Back to top</a>
+        <!-- <a href="#top" data-i18n="footer.back_to_top">Back to top</a> -->
       </nav>
     </div>
   </footer>

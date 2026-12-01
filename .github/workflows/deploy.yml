@@ -9,6 +9,7 @@ on:
       - "public/**"
       - "src/**"
       - "index.html"
+      - "books/index.html"
       - "contact/index.html"
       - "privacy/index.html"
       - "vite.config.js"

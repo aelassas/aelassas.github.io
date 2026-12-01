@@ -49,6 +49,7 @@
   --header-highlight: rgba(255, 255, 255, 0.7);
   --header-shadow: 0 1px 2px rgba(24, 32, 64, 0.06), 0 8px 24px rgba(24, 32, 64, 0.08);
   --accent-tint: rgba(10, 102, 214, 0.1);
+  --menu-hover: rgba(20, 24, 40, 0.06);
   --h1-from: rgb(5, 5, 8);
   --h1-to: rgba(5, 5, 8, 0.68);
   --focus-ring: rgba(10, 102, 214, 0.35);
@@ -78,6 +79,7 @@
   --header-highlight: rgba(255, 255, 255, 0.08);
   --header-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.4);
   --accent-tint: rgba(77, 163, 255, 0.16);
+  --menu-hover: rgba(255, 255, 255, 0.09);
   --h1-from: rgb(225, 225, 225);
   --h1-to: rgba(255, 255, 255, 0.78);
   --focus-ring: rgba(77, 163, 255, 0.4);
@@ -358,8 +360,8 @@ a:hover {
 }
 
 .lang-menu button:hover {
-  color: var(--accent);
-  background: var(--accent-tint);
+  color: var(--heading);
+  background: var(--menu-hover);
 }
 
 .lang-menu button[data-selected="true"] {
