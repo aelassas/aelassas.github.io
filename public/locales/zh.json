@@ -32,7 +32,7 @@
   "acknowledgments.intro": "感谢 <a href=\"https://signpath.io/?utm_source=foundation&utm_medium=github&utm_campaign=servy\" target=\"_blank\" rel=\"noopener noreferrer\">SignPath</a> 与 <a href=\"https://signpath.org/?utm_source=foundation&utm_medium=github&utm_campaign=servy\" target=\"_blank\" rel=\"noopener noreferrer\">SignPath Foundation</a> 为 Servy 提供免费代码签名，感谢 <a href=\"https://www.jetbrains.com/\" target=\"_blank\" rel=\"noopener noreferrer\">JetBrains</a> 为 Wexflow 提供免费开源许可证支持，感谢通过 PayPal、GitHub Sponsors、Liberapay 或 Buy Me a Coffee 支持我工作的所有朋友，以及所有提交 Bug 报告、Pull Request 或提出改进建议的大众贡献者。",
   "section.connect": "社交网络",
   "section.contact": "联系方式",
-  "contact.intro": "如果您对我的项目有任何疑问或希望开展合作，欢迎使用下方的表单与我联系。",
+  "contact.intro": "如果您对我的项目有任何疑问、希望合作或讨论机会，欢迎通过下方的表单与我联系。请注意，留言必须使用英文撰写。",
   "form.name_placeholder": "姓名",
   "form.email_placeholder": "电子邮箱",
   "form.message_placeholder": "留言内容",

@@ -32,7 +32,7 @@
   "acknowledgments.intro": "Merci à <a href=\"https://signpath.io/?utm_source=foundation&utm_medium=github&utm_campaign=servy\" target=\"_blank\" rel=\"noopener noreferrer\">SignPath</a> et la <a href=\"https://signpath.org/?utm_source=foundation&utm_medium=github&utm_campaign=servy\" target=\"_blank\" rel=\"noopener noreferrer\">SignPath Foundation</a> de fournir la signature de code gratuite pour Servy, à <a href=\"https://www.jetbrains.com/\" target=\"_blank\" rel=\"noopener noreferrer\">JetBrains</a> de soutenir Wexflow avec des licences open-source gratuites, à toutes les personnes ayant soutenu mon travail via PayPal, GitHub Sponsors, Liberapay ou Buy Me a Coffee, ainsi qu'à toutes celles qui ont signalé des problèmes, soumis des pull requests ou proposé des améliorations.",
   "section.connect": "Réseaux",
   "section.contact": "Contact",
-  "contact.intro": "Si vous avez des questions sur mes projets, souhaitez collaborer ou discuter d'une opportunité, n'hésitez pas à me contacter via le formulaire ci-dessous.",
+  "contact.intro": "Si vous avez des questions sur mes projets, souhaitez collaborer ou discuter d'une opportunité, n'hésitez pas à me contacter via le formulaire ci-dessous. Veuillez noter que les messages doivent être rédigés en anglais.",
   "form.name_placeholder": "Nom",
   "form.email_placeholder": "E-mail",
   "form.message_placeholder": "Message",
