@@ -49,7 +49,7 @@
   "contact.description": "联系 Akram El Assas - 高级软件工程师。如有关于项目的问题、合作意向或工作机会，欢迎随时联系。",
   "footer.privacy": "隐私政策",
   "cookie.ariaLabel": "Cookie 提示",
-  "cookie.message": "本网站使用 Cookie。<a href=\"/privacy/\">了解更多</a>。",
+  "cookie.message": "Este site utiliza cookies. <a href=\"/privacy/\">Saiba mais<span class=\"sr-only\"> sobre a nossa política de privacidade</span></a>.",
   "cookie.ok": "确定",
   "privacy.title": "隐私政策 - Akram El Assas",
   "privacy.description": "wexdev.com 隐私政策，说明 Google Analytics 使用方式、浏览器本地存储以及联系表单数据处理。",

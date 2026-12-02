@@ -49,7 +49,7 @@
   "contact.description": "Akram El Assas（シニア ソフトウェア エンジニア）へのお問い合わせ。プロジェクトに関するご質問、コラボレーション、お仕事のご相談はこちらからご連絡ください。",
   "footer.privacy": "プライバシー",
   "cookie.ariaLabel": "Cookie に関するお知らせ",
-  "cookie.message": "当サイトでは Cookie を使用しています。<a href=\"/privacy/\">詳細</a>",
+  "cookie.message": "このサイトでは Cookie を使用しています。<a href=\"/privacy/\">詳細を見る<span class=\"sr-only\">（プライバシーポリシー）</span></a>。",
   "cookie.ok": "OK",
   "privacy.title": "プライバシーポリシー - Akram El Assas",
   "privacy.description": "wexdev.com のプライバシーポリシー。Google Analytics の利用、ブラウザストレージ、お問い合わせフォームのデータ取り扱いについて説明します。",

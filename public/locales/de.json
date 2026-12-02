@@ -49,7 +49,7 @@
   "contact.description": "Kontaktieren Sie Akram El Assas - Senior Software Engineer. Nehmen Sie Kontakt auf bei Fragen zu Projekten, Zusammenarbeit oder Möglichkeiten.",
   "footer.privacy": "Datenschutz",
   "cookie.ariaLabel": "Cookie-Hinweis",
-  "cookie.message": "Diese Website verwendet Cookies. <a href=\"/privacy/\">Mehr erfahren</a>.",
+  "cookie.message": "Diese Website verwendet Cookies. <a href=\"/privacy/\">Mehr erfahren<span class=\"sr-only\"> über unsere Datenschutzerklärung</span></a>.",
   "cookie.ok": "OK",
   "privacy.title": "Datenschutzerklärung - Akram El Assas",
   "privacy.description": "Datenschutzerklärung für wexdev.com mit Informationen zu Google Analytics, Browser-Speicher und Kontaktformular.",

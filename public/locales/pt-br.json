@@ -49,7 +49,7 @@
   "contact.description": "Entre em contato com Akram El Assas - Engenheiro de Software Sênior. Fale comigo sobre projetos, colaboração ou oportunidades.",
   "footer.privacy": "Privacidade",
   "cookie.ariaLabel": "Aviso de cookies",
-  "cookie.message": "Este site usa cookies. <a href=\"/privacy/\">Saiba mais</a>.",
+  "cookie.message": "Este site usa cookies. <a href=\"/privacy/\">Saiba mais<span class=\"sr-only\"> sobre nossa política de privacidade</span></a>.",
   "cookie.ok": "OK",
   "privacy.title": "Política de Privacidade - Akram El Assas",
   "privacy.description": "Política de privacidade do site wexdev.com, detalhando o uso do Google Analytics, armazenamento do navegador e formulário de contato.",

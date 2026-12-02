@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /books/
+#Disallow: /books/
 
 Sitemap: https://wexdev.com/sitemap.xml

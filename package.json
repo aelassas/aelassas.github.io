@@ -10,12 +10,15 @@
     "lint": "eslint . --cache --cache-location .eslintcache",
     "lint:fix": "eslint . --fix",
     "validate:html": "html-validate **/*.html .",
+    "lhci": "npm run build && lhci autorun",
     "prepare": "husky",
     "ncu": "npm-check-updates -u",
-    "size": "ls -lh dist/assets"
+    "size": "ls -lh dist/assets",
+    "budget-check": "lhci autorun"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@lhci/cli": "^0.16.1",
     "eslint": "^10.16.0",
     "eslint-plugin-security": "^4.2.1",
     "globals": "^17.15.0",
