@@ -39,14 +39,15 @@ const i18nHeadPlugin = () => ({
         tag: 'script',
         children: `(function () {
   const supported = ['en', 'fr', 'de', 'es', 'pt-br', 'pt-pt', 'it', 'zh', 'ja', 'ko'];
-  const urlLang = new URLSearchParams(window.location.search).get('lang');
+  const aliases = { pt: 'pt-pt' };
+  const resolve = (code) => {
+    const resolved = Object.prototype.hasOwnProperty.call(aliases, code) ? aliases[code] : code;
+    return supported.includes(resolved) ? resolved : null;
+  };
+  const urlLang = resolve(new URLSearchParams(window.location.search).get('lang'));
   let storedLang = null;
-  try { storedLang = localStorage.getItem('lang'); } catch {}
-  const lang = supported.includes(urlLang)
-    ? urlLang
-    : supported.includes(storedLang)
-      ? storedLang
-      : 'en';
+  try { storedLang = resolve(localStorage.getItem('lang')); } catch {}
+  const lang = urlLang || storedLang || 'en';
   if (lang !== 'en') {
     document.documentElement.setAttribute('data-loading', '');
   }

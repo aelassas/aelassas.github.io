@@ -18,6 +18,24 @@ window.currentLang = 'en'
 export const supportedLangs = ['en', 'fr', 'de', 'es', 'pt-br', 'pt-pt', 'it', 'zh', 'ja', 'ko']
 
 /**
+ * Aliases mapping generic language codes to supported ones.
+ * @type {Object.<string,string>}
+ */
+const langAliases = { pt: 'pt-pt' }
+
+/**
+ * Resolves a language code (or alias) to a supported language code.
+ * @param {string|null} code
+ * @returns {string|null} The supported language code, or null if unsupported.
+ */
+export function resolveLang(code) {
+  if (!code) return null
+  // eslint-disable-next-line security/detect-object-injection
+  const resolved = Object.hasOwn(langAliases, code) ? langAliases[code] : code
+  return supportedLangs.includes(resolved) ? resolved : null
+}
+
+/**
  * Safely reads the stored language preference from localStorage.
  * @returns {string|null}
  */
@@ -114,7 +132,7 @@ function highlightSelectedLang(lang) {
  * @returns {Promise<void>}
  */
 export async function setLang(lang, keepQueryParam = true) {
-  const targetLang = supportedLangs.includes(lang) ? lang : 'en'
+  const targetLang = resolveLang(lang) ?? 'en'
 
   try {
     // Persist selected language in local storage
@@ -205,7 +223,7 @@ export const navigation = {
  * @returns {void}
  */
 export function switchLang(lang) {
-  const targetLang = supportedLangs.includes(lang) ? lang : 'en'
+  const targetLang = resolveLang(lang) ?? 'en'
   storeLang(targetLang)
 
   const url = new URL(window.location.href)
@@ -227,18 +245,11 @@ export async function loadInitialLanguage() {
 
   try {
     const params = new URLSearchParams(window.location.search)
-    const urlLang = params.get('lang')
-    const storedLang = getStoredLang()
+    const urlLang = resolveLang(params.get('lang'))
+    const storedLang = resolveLang(getStoredLang())
 
-    const hasUrlLang = supportedLangs.includes(urlLang)
-    const lang = hasUrlLang
-      ? urlLang
-      : supportedLangs.includes(storedLang)
-        ? storedLang
-        : 'en'
-
-    // Keep ?lang in URL if present in request, otherwise keep clean
-    await setLang(lang, hasUrlLang)
+    // Keep ?lang in URL if present in request (aliases such as pt are rewritten to pt-pt)
+    await setLang(urlLang ?? storedLang ?? 'en', urlLang !== null)
   } finally {
     document.documentElement.removeAttribute('data-loading')
   }
@@ -247,16 +258,10 @@ export async function loadInitialLanguage() {
 // Listen for browser back/forward buttons or hash changes to reflect language state
 window.addEventListener('popstate', () => {
   const params = new URLSearchParams(window.location.search)
-  const urlLang = params.get('lang')
-  const storedLang = getStoredLang()
+  const urlLang = resolveLang(params.get('lang'))
+  const storedLang = resolveLang(getStoredLang())
 
-  const lang = supportedLangs.includes(urlLang)
-    ? urlLang
-    : supportedLangs.includes(storedLang)
-      ? storedLang
-      : 'en'
-
-  setLang(lang, supportedLangs.includes(urlLang))
+  setLang(urlLang ?? storedLang ?? 'en', urlLang !== null)
 })
 
 // Intercept nav anchor link clicks to scroll smoothly without resetting language
