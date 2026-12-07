@@ -10,15 +10,15 @@ Source code for [aelassas.github.io](https://aelassas.github.io). Built with Vit
 ## Getting Started
 
 1. **Clone the repository:**
-  ```bash
-  git clone https://github.com/aelassas/aelassas.github.io.git
-  cd aelassas.github.io
-  ```
+   ```bash
+   git clone https://github.com/aelassas/aelassas.github.io.git
+   cd aelassas.github.io
+   ```
 
 2. **Install dependencies:**
-  ```bash
-  npm install
-  ```
+   ```bash
+   npm install
+   ```
 
 ## Available Scripts
 
@@ -57,7 +57,12 @@ aelassas.github.io/
 │   │   ├── contact.css   # Contact page form styles
 │   │   └── privacy.css   # Privacy policy page styles
 │   └── js/
-│       └── privacy.js    # Privacy policy page logic and localized last-updated date rendering
+│       ├── contact.js    # Contact page form handling and validation logic
+│       ├── ga.js         # Google Analytics initialization and event tracking
+│       ├── i18n.js       # Internationalization loader and DOM translation engine
+│       ├── main.js       # Core application initialization for standard pages
+│       ├── privacy.js    # Privacy policy page logic and localized last-updated date rendering
+│       └── utils.js      # Shared UI utilities (theme toggle, mobile navigation, cookie notice)
 ├── index.html            # Home page HTML markup, SEO tags, and JSON-LD schema
 ├── vite.config.js        # Vite multi-page build & asset optimization settings
 └── package.json          # Project metadata and script definitions
