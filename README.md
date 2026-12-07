@@ -10,17 +10,15 @@ Source code for [aelassas.github.io](https://aelassas.github.io). Built with Vit
 ## Getting Started
 
 1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/aelassas/aelassas.github.io.git
-   cd aelassas.github.io
-   ```
+  ```bash
+  git clone https://github.com/aelassas/aelassas.github.io.git
+  cd aelassas.github.io
+  ```
 
 2. **Install dependencies:**
-
-   ```bash
-   npm install
-   ```
+  ```bash
+  npm install
+  ```
 
 ## Available Scripts
 
@@ -44,10 +42,11 @@ aelassas.github.io/
 ├── contact/
 │   └── index.html        # Contact page HTML markup, SEO tags, and JSON-LD schema
 ├── privacy/
-│   └── index.html        # Privacy policy page HTML markup, SEO tags, and JSON-LD schema
+│   └── index.html        # Privacy policy page HTML markup, third-party disclosures, and JSON-LD schema
 ├── public/
 │   ├── assets/           # Static assets (images, self-hosted fonts)
 │   ├── locales/          # i18n translation JSON files (en, fr, de, es, pt-br, pt-pt, it, zh, ja, ko)
+│   ├── privacy.json      # Privacy policy metadata (last-updated date)
 │   ├── site.webmanifest  # Web app manifest
 │   └── sitemap.xml       # Multilingual XML sitemap
 ├── scripts/              # Build post-processing scripts
@@ -55,9 +54,21 @@ aelassas.github.io/
 │   ├── css/
 │   │   ├── base.css      # Shared layout, theme variables, header, and footer styles
 │   │   ├── home.css      # Home page specific styles
-│   │   └── contact.css   # Contact page form styles
-│   └── js/               # UI handlers, analytics, and i18n module logic
+│   │   ├── contact.css   # Contact page form styles
+│   │   └── privacy.css   # Privacy policy page styles
+│   └── js/
+│       └── privacy.js    # Privacy policy page logic and localized last-updated date rendering
 ├── index.html            # Home page HTML markup, SEO tags, and JSON-LD schema
 ├── vite.config.js        # Vite multi-page build & asset optimization settings
 └── package.json          # Project metadata and script definitions
 ```
+
+## Privacy & Third-Party Disclosures
+
+The `privacy/index.html` page documents data handling across all 10 supported locales (`en`, `fr`, `de`, `es`, `pt-br`, `pt-pt`, `it`, `zh`, `ja`, `ko`). The page dynamically renders a localized last-updated date from `public/privacy.json` via `src/js/privacy.js` and covers:
+
+* **Analytics**: Aggregated traffic metrics via Google Analytics with opt-out details.
+* **Browser Storage**: Essential `localStorage` usage for theme and language preferences.
+* **Contact Form**: Form submission processing via Formspree.
+* **Book Links & Redirection**: External book link routing and aggregated click statistics via Linkly.
+* **Hosting, Scope & Retention**: Static hosting on GitHub Pages, policy scope, data retention, and updates.
