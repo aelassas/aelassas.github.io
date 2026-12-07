@@ -202,6 +202,11 @@ export async function setLang(lang, keepQueryParam = true) {
 
     // Visually highlight the selected language in the UI
     highlightSelectedLang(targetLang)
+
+    // Notify listeners (e.g. dynamic privacy last-updated date) that language changed
+    window.dispatchEvent(new CustomEvent('langchange', {
+      detail: { lang: targetLang, translations },
+    }))
   } catch (err) {
     console.error(`Failed to load ${targetLang} translations:`, err)
   }
