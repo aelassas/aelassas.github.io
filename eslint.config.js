@@ -9,6 +9,7 @@ export default defineConfig([
       'node_modules/',
       'public/',
       'dist/',
+      '.github/',
       '.vite/',
       'coverage/',
     ],
