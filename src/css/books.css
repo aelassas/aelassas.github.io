@@ -1,0 +1,36 @@
+article time {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.heading-anchor-wrap {
+  position: relative;
+  scroll-margin-top: 2rem;
+}
+
+.heading-anchor {
+  position: absolute;
+  left: -1.35em;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  padding-right: 0.35em;
+  color: #000000;
+  text-decoration: none;
+}
+
+.heading-anchor:hover,
+.heading-anchor:focus-visible {
+  color: #000000;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .heading-anchor {
+    position: static;
+    transform: none;
+    vertical-align: middle;
+    margin-right: 0.35em;
+  }
+}

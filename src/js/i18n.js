@@ -122,6 +122,29 @@ function highlightSelectedLang(lang) {
 }
 
 /**
+ * Formats all `<time datetime="YYYY-MM-DD">` elements according to `lang`.
+ *
+ * @param {string} lang - Target language code.
+ */
+export function formatLocalizedDates(lang) {
+  const formatter = new Intl.DateTimeFormat(lang, {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  })
+
+  document.querySelectorAll('time[datetime]').forEach(el => {
+    const raw = el.getAttribute('datetime')
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(raw ?? '')
+    if (!match) return
+
+    const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])))
+    el.textContent = formatter.format(date)
+  })
+}
+
+/**
  * Changes the website language to the specified `lang`,
  * fetches corresponding translation JSON,
  * applies translations, updates page title, canonical link, and URL,
@@ -148,6 +171,9 @@ export async function setLang(lang, keepQueryParam = true) {
 
     // Apply translations to the current page
     applyTranslations(translations)
+
+    // Format <time datetime="..."> elements for the active language
+    formatLocalizedDates(targetLang)
 
     // Store current language globally
     window.currentLang = targetLang

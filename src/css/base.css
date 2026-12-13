@@ -469,6 +469,7 @@ main p {
   flex-shrink: 0;
   /* background: var(--glass); */
   border-top: 1px solid var(--glass-border);
+  margin-bottom: 5rem;
 }
 
 .site-footer__inner {
